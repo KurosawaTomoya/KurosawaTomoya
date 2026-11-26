@@ -5,7 +5,6 @@
 <p align="center">
   <a href="#identity">IDENTITY</a> &nbsp; / &nbsp;
   <a href="#github-telemetry">TELEMETRY</a> &nbsp; / &nbsp;
-  <a href="#project-explorer">PROJECTS</a> &nbsp; / &nbsp;
   <a href="#connect">CONNECT</a>
 </p>
 
@@ -37,45 +36,6 @@ approach: one block, one experiment, one improvement at a time
 <img src="assets/languages.svg" width="100%" alt="Language signal: detected primary languages by number of original public repositories. Forks and repositories without a detected language are excluded; this is not a proficiency rating." />
 
 <sub>Real GitHub data, rendered as repository-hosted SVGs. Refreshes daily and on demand; the date printed on each widget is its snapshot date. No third-party stats-card service or additional personal access token required.</sub>
-
-## Project explorer
-
-### BeaconWaypointsReloaded
-
-**Original repository** · Java · Minecraft plugin
-
-Turns Minecraft beacons into fast-travel points. A project at the intersection of world exploration and server gameplay.
-
-[Explore the repository →](https://github.com/KurosawaTomoya/BeaconWaypointsReloaded)
-
-### Geyser
-
-**Fork / upstream project: GeyserMC** · Java / Bedrock cross-play
-
-A bridge that lets Minecraft: Bedrock Edition players connect to Minecraft: Java Edition servers.
-
-[Explore my fork →](https://github.com/KurosawaTomoya/Geyser) · [Upstream →](https://github.com/GeyserMC/Geyser)
-
-### ViaBackwards
-
-**Fork / upstream project: ViaVersion** · Protocol compatibility
-
-Allows older Minecraft clients to connect to newer server versions.
-
-[Explore my fork →](https://github.com/KurosawaTomoya/ViaBackwards) · [Upstream →](https://github.com/ViaVersion/ViaBackwards)
-
-<details>
-<summary><strong>Open the rest of the inventory</strong></summary>
-
-- [CappyRTPGUI](https://github.com/KurosawaTomoya/CappyRTPGUI) — fork.
-- [oraxen](https://github.com/KurosawaTomoya/oraxen) — fork; custom items, textures and resource-pack tooling.
-- [TGVNKeepInventoryRune](https://github.com/KurosawaTomoya/TGVNKeepInventoryRune) — fork.
-- [DeluxeMenus](https://github.com/KurosawaTomoya/DeluxeMenus) — fork; Minecraft GUI menus.
-- [This workspace](https://github.com/KurosawaTomoya/KurosawaTomoya) — profile design, SVG widgets and their refresh workflow.
-
-Forks retain their upstream identity; a fork listing is not a claim of authorship or upstream contribution.
-
-</details>
 
 ## Connect
 

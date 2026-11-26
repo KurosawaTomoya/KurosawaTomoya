@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-labelledby="title desc">
+<title id="title">Kurosawa Tomoya — developer workspace</title><desc id="desc">Vietnamese developer who loves Minecraft and anime. Neon cyan and violet voxel-inspired terminal banner.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1c2b43" stroke-width="0.6"/></pattern>
+<linearGradient id="accent"><stop stop-color="#64ffda"/><stop offset="1" stop-color="#b794ff"/></linearGradient></defs>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="959" height="307" rx="18" fill="#0b1020" stroke="#23314b"/>
+<rect x="1" y="1" width="958" height="306" rx="18" fill="url(#grid)"/>
+<path d="M 625 1 L 958 1 L 958 306 L 790 306 Z" fill="#131d35" opacity="0.75"/>
+<path d="M 710 1 L 560 306 M 800 1 L 650 306 M 890 1 L 740 306" stroke="#23314b" stroke-width="1"/>
+<rect x="28" y="25" width="904" height="35" rx="8" fill="#10192b" stroke="#23314b"/>
+<circle cx="46" cy="42" r="4" fill="#f778ba"/><circle cx="62" cy="42" r="4" fill="#f3c969"/><circle cx="78" cy="42" r="4" fill="#64ffda"/>
+<g fill="none" stroke-linejoin="round"><path d="M 784 96 L 864 141 L 864 218 L 784 264 L 704 218 L 704 141 Z" stroke="#384c70"/>
+<path d="M 784 117 L 844 151 L 844 207 L 784 242 L 724 207 L 724 151 Z" stroke="url(#accent)" stroke-width="2"/>
+<path d="M 724 151 L 784 185 L 844 151 M 784 185 L 784 242" stroke="#64ffda" stroke-width="2"/>
+<path d="M 744 143 L 804 177 L 804 229 M 765 131 L 824 165 L 824 218" stroke="#64ffda" opacity="0.22"/>
+<path d="M 704 177 L 670 177 L 670 236 L 626 236 M 864 177 L 902 177 L 902 104 L 928 104" stroke="#384c70"/>
+</g><circle cx="626" cy="236" r="4" fill="#b794ff"/><circle cx="928" cy="104" r="4" fill="#64ffda"/>
+<rect x="28" y="287" width="904" height="2" rx="1" fill="#23314b"/>
+<rect x="28" y="287" width="180" height="2" rx="1" fill="url(#accent)"><animate attributeName="x" values="28;752;28" dur="12s" repeatCount="indefinite"/></rect><text x="106" y="46" fill="#9badc6" font-size="12" font-weight="400" >tomoya / developer-workspace</text><text x="912" y="46" fill="#64ffda" font-size="10" font-weight="600" text-anchor="end" letter-spacing="2">PROFILE / 01</text><text x="32" y="102" fill="#64ffda" font-size="11" font-weight="700" letter-spacing="3">HELLO, WORLD. I AM</text><text x="28" y="151" fill="#eef5ff" font-size="47" font-weight="800" letter-spacing="2">KUROSAWA</text><text x="28" y="204" fill="#eef5ff" font-size="47" font-weight="800" letter-spacing="2">TOMOYA</text><text x="31" y="239" fill="#9badc6" font-size="14" font-weight="400" >Vietnamese developer / Minecraft enthusiast / anime fan</text><text x="31" y="266" fill="#64ffda" font-size="12" font-weight="400" font-family="Consolas, monospace">&gt; exploring code, one block at a time_</text>
+</g></svg>

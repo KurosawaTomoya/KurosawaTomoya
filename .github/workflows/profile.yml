@@ -1,0 +1,66 @@
+name: Refresh profile widgets
+
+on:
+  schedule:
+    - cron: '17 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/profile.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-widgets-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test renderer
+        run: python3 -m unittest discover -s tests -v
+
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Render widgets from public GitHub data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_profile.py --user KurosawaTomoya
+      - name: Commit refreshed widgets
+        run: |
+          git add -- assets/hero.svg assets/telemetry.svg assets/activity.svg assets/languages.svg
+          if git diff --cached --quiet; then
+            echo 'Widgets are already current.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(profile): refresh public GitHub widgets'
+          git push origin HEAD:main
